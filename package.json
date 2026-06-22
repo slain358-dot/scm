@@ -1,0 +1,11 @@
+{
+  "name": "scm-student-care-management",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SCM educational work system with local Node backend and SQLite database",
+  "scripts": {
+    "start": "node server.js",
+    "smoke": "node scripts/smoke-test.js",
+    "test": "node scripts/smoke-test.js"
+  }
+}
